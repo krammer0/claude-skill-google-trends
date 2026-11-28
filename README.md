@@ -17,6 +17,13 @@ cp -r claude-skill-google-trends/skills/google-trends ~/.claude/skills/google-tr
 
 Then set the token where Claude Code runs: `export APIFY_TOKEN=<token from Apify Console > Settings > API & Integrations>`.
 
+## Install as a Claude Code plugin
+
+```text
+/plugin marketplace add krammer0/claude-skill-google-trends
+/plugin install google-trends@claude-skill-google-trends
+```
+
 ## Try it
 
 ```text

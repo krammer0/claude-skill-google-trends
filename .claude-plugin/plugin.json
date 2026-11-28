@@ -1,0 +1,20 @@
+{
+  "name": "google-trends",
+  "displayName": "Google Trends",
+  "version": "1.0.0",
+  "description": "Google Trends interest over time, by region and city, and related queries. Via Apify.",
+  "author": {
+    "name": "krammer0",
+    "url": "https://github.com/krammer0"
+  },
+  "homepage": "https://github.com/krammer0/claude-skill-google-trends",
+  "repository": "https://github.com/krammer0/claude-skill-google-trends",
+  "license": "MIT",
+  "keywords": [
+    "google-trends",
+    "search-trends",
+    "keywords",
+    "scraper",
+    "apify"
+  ]
+}

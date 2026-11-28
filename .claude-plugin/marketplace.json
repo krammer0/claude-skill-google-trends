@@ -1,0 +1,16 @@
+{
+  "name": "claude-skill-google-trends",
+  "description": "Google Trends interest over time, by region and city, and related queries. Via Apify.",
+  "owner": {
+    "name": "krammer0",
+    "url": "https://github.com/krammer0"
+  },
+  "plugins": [
+    {
+      "name": "google-trends",
+      "displayName": "Google Trends",
+      "source": "./",
+      "description": "Google Trends interest over time, by region and city, and related queries. Via Apify."
+    }
+  ]
+}
